@@ -4,6 +4,7 @@
 [![MG Digital](https://img.shields.io/badge/MG%20Digital-sitios%20y%20sistemas-1f6feb?style=for-the-badge)](https://mgdigital.com.ar)
 [![QRZ](https://img.shields.io/badge/QRZ-LU2MCA-b45309?style=for-the-badge)](https://www.qrz.com/db/LU2MCA)
 [![Telegram](https://img.shields.io/badge/Telegram-@Amammoli-229ed9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Amammoli)
+[![Codeberg](https://img.shields.io/badge/Codeberg-camammoli-2185d0?style=for-the-badge&logo=codeberg&logoColor=white)](https://codeberg.org/camammoli)
 
 ## 👋 Hola, soy Carlos
 
@@ -49,6 +50,8 @@ Herramientas web gratuitas, sin cuenta, que podés abrir ya mismo:
 | [lista_pihole](https://github.com/camammoli/lista_pihole) | Lista de bloqueo para Pi-hole contra publicidad en apps de cámaras e IoT. |
 | [git-rundown](https://github.com/camammoli/git-rundown) · [Teclado](https://github.com/camammoli/Teclado) | Estado de muchos repos de un vistazo · detector de layout de teclado en Linux. |
 | [iptv](https://github.com/camammoli/iptv) · [Manuales](https://github.com/camammoli/Manuales) | Lista M3U de TV argentina · manuales de programación de distribución libre. |
+
+> 🔁 También estoy en **[Codeberg](https://codeberg.org/camammoli)**, donde espejo `mouse-vertical`, `claves-app`, `gloton` y `andamio` (los publico en los dos lados a la vez). Mi perfil de allá enlaza de vuelta a este.
 
 ## 🎮 Juegos en BASIC
 
